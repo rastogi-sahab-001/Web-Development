@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GLA University Student Registration Portal">
+    <title>Student Registration Portal | GLA University</title>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header id="top">
+        <h1>GLA University – Student Registration Portal</h1>
+
+        <p>
+            <em>Your Journey Towards a Better Future Starts Here.</em>
+        </p>
+
+        <img
+            src="images/large_GLA_University_Mathura_bf39757d70_218560b27a.png"
+            alt="GLA University Logo"
+            width="500"
+        >
+    </header>
+
+    <main>
+
+        <!-- Main Registration Form -->
+        <form method="post" enctype="multipart/form-data">
+
+            <!-- Personal Information -->
+            <section>
+                <h2>Personal Information</h2>
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                <table border="1">
+
+                    <thead>
+                        <tr>
+                            <th>Field</th>
+                            <th>Details</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>
+                                <label for="name">Full Name</label>
+                            </td>
+                            <td>
+                                <input
+                                    type="text"
+                                    name="name"
+                                    id="name"
+                                    placeholder="Enter your name"
+                                    required
+                                >
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <label for="father">Father's Name</label>
+                            </td>
+                            <td>
+                                <input
+                                    type="text"
+                                    name="father"
+                                    id="father"
+                                    placeholder="Enter father's name"
+                                    required
+                                >
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <label for="mother">Mother's Name</label>
+                            </td>
+                            <td>
+                                <input
+                                    type="text"
+                                    name="mother"
+                                    id="mother"
+                                    placeholder="Enter mother's name"
+                                    required
+                                >
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <label for="dob">Date of Birth</label>
+                            </td>
+                            <td>
+                                <input
+                                    type="date"
+                                    name="dob"
+                                    id="dob"
+                                    required
+                                >
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <label for="email">Email</label>
+                            </td>
+                            <td>
+                                <input
+                                    type="email"
+                                    name="email"
+                                    id="email"
+                                    placeholder="Enter your email"
+                                    required
+                                >
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <label for="phone">Mobile Number</label>
+                            </td>
+                            <td>
+                                <input
+                                    type="tel"
+                                    name="phone"
+                                    id="phone"
+                                    placeholder="Enter mobile number"
+                                    pattern="[0-9]{10}"
+                                    maxlength="10"
+                                    required
+                                >
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Gender</td>
+                            <td>
+
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    id="male"
+                                    value="Male"
+                                    required
+                                >
+                                <label for="male">Male</label>
+
+                                <input
+                                    type="radio"
+                                    name="gender"
+                                    id="female"
+                                    value="Female"
+                                >
+                                <label for="female">Female</label>
+
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>
+                                <label for="bloodGroup">Blood Group</label>
+                            </td>
+
+                            <td>
+                                <select
+                                    name="bloodGroup"
+                                    id="bloodGroup"
+                                    required
+                                >
+
+                                    <option value="" selected disabled>
+                                        Select Blood Group
+                                    </option>
+
+                                    <option value="A+">A+</option>
+                                    <option value="A-">A-</option>
+                                    <option value="B+">B+</option>
+                                    <option value="B-">B-</option>
+                                    <option value="AB+">AB+</option>
+                                    <option value="AB-">AB-</option>
+                                    <option value="O+">O+</option>
+                                    <option value="O-">O-</option>
+
+                                </select>
+                            </td>
+                        </tr>
+
+                    </tbody>
+                </table>
+                </fieldset>
+            </section>
+
+
+            <!-- Academic Details -->
+            <section>
+
+                <h2>Academic Details</h2>
+
+                <fieldset>
+                    <legend>Educational Information</legend>
+
+                    <table border="1">
+
+                        <thead>
+                            <tr>
+                                <th>Field</th>
+                                <th>Details</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>
+                                    <label for="registration">
+                                        Registration Number
+                                    </label>
+                                </td>
+
+                                <td>
+                                    <input
+                                        type="text"
+                                        name="registration"
+                                        id="registration"
+                                        required
+                                    >
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <label for="school">
+                                        Previous School Name
+                                    </label>
+                                </td>
+
+                                <td>
+                                    <input
+                                        type="text"
+                                        name="school"
+                                        id="school"
+                                        required
+                                    >
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <label for="class">
+                                        Class / Qualification
+                                    </label>
+                                </td>
+
+                                <td>
+                                    <select
+                                        name="class"
+                                        id="class"
+                                        required
+                                    >
+
+                                        <option value="" selected disabled>
+                                            Select Class
+                                        </option>
+
+                                        <option value="Class 10">
+                                            Class 10th
+                                        </option>
+
+                                        <option value="Class 12">
+                                            Class 12th
+                                        </option>
+
+                                        <option value="Diploma">
+                                            Diploma
+                                        </option>
+
+                                        <option value="Undergraduate">
+                                            Undergraduate (B.Tech, BCA, BBA, etc.)
+                                        </option>
+
+                                        <option value="Postgraduate">
+                                            Postgraduate (M.Tech, MCA, MBA, etc.)
+                                        </option>
+
+                                        <option value="Other">
+                                            Other
+                                        </option>
+
+                                    </select>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <label for="year">Passing Year</label>
+                                </td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        name="year"
+                                        id="year"
+                                        placeholder="Enter Passing Year"
+                                        min="2000"
+                                        max="2035"
+                                        required
+                                    >
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>
+                                    <label for="CGPA">
+                                        Percentage / CGPA
+                                    </label>
+                                </td>
+
+                                <td>
+                                    <input
+                                        type="number"
+                                        step="0.01"
+                                        name="CGPA"
+                                        id="CGPA"
+                                        placeholder="Enter Percentage / CGPA"
+                                        min="0"
+                                        max="100"
+                                        required
+                                    >
+                                </td>
+                            </tr>
+
+                        </tbody>
+                    </table>
+
+                </fieldset>
+            </section>
+
+
+            <!-- Course Selection -->
+            <section>
+
+                <h2>Course Selection</h2>
+
+                <fieldset>
+                    <legend>Select Your Course</legend>
+
+                    <input
+                        type="radio"
+                        name="course"
+                        id="Btech"
+                        value="B.Tech"
+                        required
+                    >
+                    <label for="Btech">B.Tech</label>
+
+                    <br>
+
+                    <input
+                        type="radio"
+                        name="course"
+                        id="BCA"
+                        value="BCA"
+                    >
+                    <label for="BCA">BCA</label>
+
+                    <br>
+
+                    <input
+                        type="radio"
+                        name="course"
+                        id="BBA"
+                        value="BBA"
+                    >
+                    <label for="BBA">BBA</label>
+
+                    <br>
+
+                    <input
+                        type="radio"
+                        name="course"
+                        id="MBA"
+                        value="MBA"
+                    >
+                    <label for="MBA">MBA</label>
+
+                    <br>
+
+                    <input
+                        type="radio"
+                        name="course"
+                        id="MCA"
+                        value="MCA"
+                    >
+                    <label for="MCA">MCA</label>
+
+                </fieldset>
+
+
+                <!-- Specialization -->
+                <fieldset>
+                    <legend>Specialization</legend>
+
+                    <input
+                        type="checkbox"
+                        name="specialization[]"
+                        id="Computer_Science"
+                        value="Computer Science"
+                    >
+                    <label for="Computer_Science">
+                        Computer Science
+                    </label>
+
+                    <br>
+
+                    <input
+                        type="checkbox"
+                        name="specialization[]"
+                        id="Artificial_Intelligence"
+                        value="Artificial Intelligence"
+                    >
+                    <label for="Artificial_Intelligence">
+                        Artificial Intelligence
+                    </label>
+
+                    <br>
+
+                    <input
+                        type="checkbox"
+                        name="specialization[]"
+                        id="Cyber_Security"
+                        value="Cyber Security"
+                    >
+                    <label for="Cyber_Security">
+                        Cyber Security
+                    </label>
+
+                    <br>
+
+                    <input
+                        type="checkbox"
+                        name="specialization[]"
+                        id="Information_Technology"
+                        value="Information Technology"
+                    >
+                    <label for="Information_Technology">
+                        Information Technology
+                    </label>
+
+                    <br>
+
+                    <input
+                        type="checkbox"
+                        name="specialization[]"
+                        id="Data_Science"
+                        value="Data Science"
+                    >
+                    <label for="Data_Science">
+                        Data Science
+                    </label>
+
+                </fieldset>
+
+            </section>
+
+
+            <!-- Address Details -->
+            <section>
+
+                <h2>Address Details</h2>
+
+                <fieldset>
+                    <legend>Address Information</legend>
+
+                    <label for="address">Full Address:</label>
+
+                    <br>
+
+                    <textarea
+                        name="address"
+                        id="address"
+                        rows="5"
+                        cols="30"
+                        placeholder="Enter your full address"
+                        required
+                    ></textarea>
+
+                    <br>
+
+                    <label for="city">City:</label>
+
+                    <input
+                        type="text"
+                        name="city"
+                        id="city"
+                        required
+                    >
+
+                    <br>
+
+                    <label for="state">State:</label>
+
+                    <select
+                        name="state"
+                        id="state"
+                        required
+                    >
+
+                        <option value="" selected disabled>
+                            Select State
+                        </option>
+
+                        <option value="Uttar Pradesh">
+                            Uttar Pradesh
+                        </option>
+
+                        <option value="Delhi">
+                            Delhi
+                        </option>
+
+                        <option value="Haryana">
+                            Haryana
+                        </option>
+
+                        <option value="Rajasthan">
+                            Rajasthan
+                        </option>
+
+                        <option value="Madhya Pradesh">
+                            Madhya Pradesh
+                        </option>
+
+                        <option value="Bihar">
+                            Bihar
+                        </option>
+
+                        <option value="Maharashtra">
+                            Maharashtra
+                        </option>
+
+                        <option value="Others">
+                            Others
+                        </option>
+
+                    </select>
+
+                    <br>
+
+                    <label for="pincode">Pin Code:</label>
+
+                    <input
+                        type="text"
+                        name="pincode"
+                        id="pincode"
+                        placeholder="244412"
+                        pattern="[0-9]{6}"
+                        maxlength="6"
+                        required
+                    >
+
+                </fieldset>
+
+            </section>
+
+
+            <!-- Document Upload -->
+            <section>
+
+                <h2>Document Upload</h2>
+
+                <fieldset>
+                    <legend>Upload Required Documents</legend>
+
+                    <label for="photo">
+                        Passport Size Photo:
+                    </label>
+
+                    <input
+                        type="file"
+                        accept=".jpg,.jpeg,.png"
+                        name="photo"
+                        id="photo"
+                        required
+                    >
+
+                    <br>
+
+                    <label for="marksheet_10">
+                        10th Marksheet:
+                    </label>
+
+                    <input
+                        type="file"
+                        accept=".pdf"
+                        name="marksheet_10"
+                        id="marksheet_10"
+                        required
+                    >
+
+                    <br>
+
+                    <label for="marksheet_12">
+                        12th Marksheet:
+                    </label>
+
+                    <input
+                        type="file"
+                        accept=".pdf"
+                        name="marksheet_12"
+                        id="marksheet_12"
+                        required
+                    >
+
+                    <br>
+
+                    <label for="adhaar">
+                        Aadhaar Card:
+                    </label>
+
+                    <input
+                        type="file"
+                        accept=".pdf"
+                        name="adhaar"
+                        id="adhaar"
+                        required
+                    >
+
+                    <br>
+
+                    <label for="signature">
+                        Signature:
+                    </label>
+
+                    <input
+                        type="file"
+                        accept=".jpg,.jpeg,.png"
+                        name="signature"
+                        id="signature"
+                        required
+                    >
+
+                </fieldset>
+
+            </section>
+
+
+            <!-- Terms and Conditions -->
+            <section>
+                <h2>Terms & Conditions</h2>
+
+                <fieldset>
+                    <legend>Terms & Conditions</legend>
+                <p>
+                    I hereby declare that all the information and
+                    documents provided by me in this registration
+                    form are true and correct to the best of my
+                    knowledge. I agree to follow all the rules and
+                    regulations of GLA University.
+                </p>
+
+                <input
+                    type="checkbox"
+                    name="agree"
+                    id="agree"
+                    value="Yes"
+                    required
+                >
+
+                <label for="agree">
+                    I agree to the Terms & Conditions.
+                </label>
+                </fieldset> 
+            </section>
+
+
+            <!-- Form Buttons -->
+            <section>
+
+                <br>
+
+                <button type="submit">
+                    Submit Registration
+                </button>
+
+                <button type="reset">
+                    Reset Form
+                </button>
+
+            </section>
+
+        </form>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <hr>
+
+        <p>
+            University Name: GLA University
+
+            <br>
+
+            Address: Mathura, Uttar Pradesh, India
+
+            <br>
+
+            <a href="mailto:admissions@gla.ac.in">
+                admissions@gla.ac.in
+            </a>
+
+            <br>
+
+            Copyright: &copy; 2026 GLA University.
+            All Rights Reserved.
+
+            <br>
+
+            <a href="#top">Back to Top</a>
+
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
