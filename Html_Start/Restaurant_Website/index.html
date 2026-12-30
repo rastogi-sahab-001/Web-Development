@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant-Website</title>
+</head>
+
+<body>
+    <header id="top">
+        <h1>Foodie's Paradise</h1>
+        <p>Delicious Food, Happy Life!</p>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#categories">categories</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#special">Special Dishes</a></li>
+                <li><a href="#reservation">Reservation</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home">
+            <h2>Welcome to Foodie's Paradise</h2>
+
+            <p>Experience the taste of delicious food made with fresh ingredients and love.</p>
+
+            <img src="images/restaurant.png" alt="Foodie's Paradise Restaurant" width="500">
+
+            <br>
+
+            <a href="#menu">Explore Our Menu</a>
+        </section>
+        <section id="about">
+            <h2>About Our Restaurant</h2>
+
+            <p>
+                Foodie's Paradise is a family-friendly restaurant
+                serving delicious and fresh food.
+            </p>
+
+            <h3>Our Story</h3>
+
+            <p>
+                Our restaurant was established with a passion
+                for providing tasty food and excellent service.
+            </p>
+
+            <h3>Our Speciality</h3>
+
+            <ul>
+                <li>Fresh Ingredients</li>
+                <li>Delicious Food</li>
+                <li>Affordable Prices</li>
+                <li>Friendly Service</li>
+            </ul>
+
+            <img src="images/restaurant.png" alt="Restaurant Interior" width="400">
+        </section>
+        <section id="categories">
+            <h2>Our Food Categories</h2>
+
+            <article>
+                <h3>Pizza</h3>
+                <img src="images/pizza.png" alt="Delicious Pizza" width="250">
+                <p>Enjoy our delicious and cheesy pizzas.</p>
+            </article>
+
+            <article>
+                <h3>Burgers</h3>
+                <img src="images/burger.png" alt="Delicious Burger" width="250">
+                <p>Fresh and tasty burgers made with love.</p>
+            </article>
+
+            <article>
+                <h3>Pasta</h3>
+                <img src="images/pasta.png" alt="Delicious Pasta" width="250">
+                <p>Enjoy creamy and flavorful pasta.</p>
+            </article>
+
+            <article>
+                <h3>Desserts</h3>
+                <p>Sweet treats to make your day special.</p>
+            </article>
+
+            <article>
+                <h3>Beverages</h3>
+                <p>Refreshing drinks for every mood.</p>
+            </article>
+        </section>
+        <section id="menu">
+            <h2>Our Food Menu</h2>
+
+            <table border="1">
+                <caption>Restaurant Food Menu</caption>
+
+                <thead>
+                    <tr>
+                        <th>S.No.</th>
+                        <th>Food Item</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                        <th>Category</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Margherita Pizza</td>
+                        <td>Classic cheese pizza</td>
+                        <td>₹199</td>
+                        <td>Pizza</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Cheese Burger</td>
+                        <td>Burger with fresh cheese</td>
+                        <td>₹149</td>
+                        <td>Burger</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>White Sauce Pasta</td>
+                        <td>Creamy white sauce pasta</td>
+                        <td>₹179</td>
+                        <td>Pasta</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>Chocolate Cake</td>
+                        <td>Rich chocolate dessert</td>
+                        <td>₹99</td>
+                        <td>Dessert</td>
+                    </tr>
+
+                    <tr>
+                        <td>5</td>
+                        <td>Cold Coffee</td>
+                        <td>Chilled creamy coffee</td>
+                        <td>₹89</td>
+                        <td>Beverage</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <td colspan="5">All prices are in Indian Rupees (₹).</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <section id="special">
+            <h2>Our Special Dishes</h2>
+
+            <article>
+                <figure>
+                    <img src="images/pizza.png" alt="Special Cheese Pizza" width="250">
+                    <figcaption>Special Cheese Pizza</figcaption>
+                </figure>
+
+                <p>Delicious pizza loaded with fresh cheese and vegetables.</p>
+                <p><strong>Price:</strong> ₹249</p>
+            </article>
+
+            <article>
+                <figure>
+                    <img src="images/burger.png" alt="Special Veg Burger" width="250">
+                    <figcaption>Special Veg Burger</figcaption>
+                </figure>
+
+                <p>Crispy vegetable patty with fresh vegetables and sauces.</p>
+                <p><strong>Price:</strong> ₹179</p>
+            </article>
+
+            <article>
+                <figure>
+                    <img src="images/pasta.png" alt="Special Creamy Pasta" width="250">
+                    <figcaption>Special Creamy Pasta</figcaption>
+                </figure>
+
+                <p>Rich and creamy pasta prepared with special ingredients.</p>
+                <p><strong>Price:</strong> ₹199</p>
+            </article>
+        </section>
+        <section id="reservation">
+            <h2>Book Your Table</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Reservation Details</legend>
+
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                    <br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    <br><br>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required>
+                    <br><br>
+
+                    <label for="date">Reservation Date:</label>
+                    <input type="date" id="date" name="date" required>
+                    <br><br>
+
+                    <label for="time">Reservation Time:</label>
+                    <input type="time" id="time" name="time" required>
+                    <br><br>
+
+                    <label for="guests">Number of Guests:</label>
+                    <select id="guests" name="guests">
+                        <option value="" selected disabled>Select Guests</option>
+                        <option value="1">1 Person</option>
+                        <option value="2">2 People</option>
+                        <option value="3">3 People</option>
+                        <option value="4">4 People</option>
+                        <option value="5">5 People</option>
+                        <option value="6">6 People</option>
+                    </select>
+                    <br><br>
+
+                    <label for="requests">Special Requests:</label>
+                    <textarea id="requests" name="requests" rows="4" cols="30"
+                        placeholder="Any special requirements?"></textarea>
+                    <br><br>
+
+                    <button type="submit">Book Table</button>
+                    <button type="reset">Reset Form</button>
+
+                </fieldset>
+
+            </form>
+        </section>
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <h3>Restaurant Address</h3>
+            <address>
+                Foodie's Paradise,<br>
+                Mathura, Uttar Pradesh, India.
+            </address>
+
+            <h3>Contact Information</h3>
+
+            <p>Phone: <a href="tel:+919876543210">+91 9876543210</a></p>
+
+            <p>Email: <a href="mailto:foodies@example.com">foodies@example.com</a></p>
+
+            <h3>Opening Hours</h3>
+
+            <ul>
+                <li>Monday - Friday: 10 AM - 10 PM</li>
+                <li>Saturday - Sunday: 11 AM - 11 PM</li>
+            </ul>
+
+            <h3>Follow Us</h3>
+
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+
+            <br>
+
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </section>
+
+    </main>
+    <footer>
+        <hr>
+
+        <h3>Foodie's Paradise</h3>
+
+        <p>Delicious Food, Happy Life!</p>
+
+        <p>&copy; 2026 Foodie's Paradise. All Rights Reserved.</p>
+
+        <a href="#top">Back to Top</a>
+    </footer>
+</body>
+
+</html>
